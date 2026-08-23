@@ -1,0 +1,12 @@
+torch
+torchvision
+ultralytics
+opencv-python
+numpy
+albumentations
+tqdm
+pyyaml
+rich
+scikit-image
+shapely
+pillow

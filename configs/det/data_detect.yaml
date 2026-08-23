@@ -1,0 +1,13 @@
+# YOLOv8 Dataset Configuration for Car Plate Detection
+
+# Dataset root directory (use absolute path on Windows to avoid resolution issues)
+path: F:/TEST/DL_CV/project3/CarDatabase
+
+# Train/val/test sets
+train: train/images
+val: val/images
+test: test/images
+
+# Class names
+names:
+  0: plate
